@@ -1,3 +1,5 @@
+> Renamed Dec 20, 2026 from `MuseAi-Oauth` to `museai-oauth-demo`. Old name burned, never reuse. Repository preserved, never deleted.
+
 <div align="center">
 
 # MuseAi-Oauth
